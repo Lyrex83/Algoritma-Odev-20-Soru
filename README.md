@@ -55,8 +55,8 @@ import java.util.Scanner;
 
 public class Soru3 {
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-
+        Scanner input = new Scanner(System.in); 
+        
         System.out.println("Sayi 1 Giriniz");
         double a = input.nextDouble();
 
@@ -65,10 +65,29 @@ public class Soru3 {
 
         System.out.println("Toplam: " + (a + b));
         System.out.println("Çarpim: " + (a * b));
-
     
     }
 }
 ```
 ### 4) Klavyeden kütlesi ve molekül ağırlığı girilen maddenin mol sayısını hesaplayan program.
+```java
+import java.util.Scanner;
+
+public class Soru4 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        
+        System.out.println("Molekül ağirliğini giriniz");
+        double Ma = input.nextDouble();
+        
+        System.out.println("Kütleyi giriniz");
+        double M = input.nextDouble();
+        
+        double mol = M/Ma;
+        
+        System.out.println("Mol :" + mol);
+         
+     }
+}
+```
 
