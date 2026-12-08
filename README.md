@@ -84,10 +84,30 @@ public class Soru4 {
         double M = input.nextDouble();
         
         double mol = M/Ma;
-        
+     
+
         System.out.println("Mol :" + mol);
          
      }
 }
 ```
+### 5) Klavyeden girilen sayı eğer 100'den büyükse o sayının %10'u kadar üstüne ilave eden program.
+```java
+import java.util.Scanner;
 
+public class Soru5 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Bir sayi giriniz: ");
+        double sayi = input.nextDouble();
+
+        if(sayi >= 100){
+
+            System.out.println("Sayi :" + (sayi + sayi/10));
+         } else {
+            System.out.println("Sayi" + sayi);
+         }
+   }
+}
+```
