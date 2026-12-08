@@ -136,3 +136,69 @@ public class Soru6 {
     }
 }
 ```
+### 7)Klavyeden girilen a sayısının, yine klavyeden girilen b sayısına tam bölünüp bölünmediğini veren program.
+```java
+import java.util.Scanner;
+
+public class Soru7 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        
+        System.out.println("a'yı giriniz: ");
+        double a = input.nextDouble();
+
+        System.out.println("b 'yi giriniz: ");
+        double b = input.nextDouble();
+
+        if(a % b == 0){
+        System.out.println("a sayisi b sayisina tam bölünür);
+        } else {
+        System.out.println("a sayisi b sayisina tam bölünmez");
+        }
+        
+       }
+  }
+```
+
+### 8) Klavyeden girilen pozitif bir a tamsayısının tam bölenlerini hesaplayıp listeleyen program.
+```java
+import java.util.Scanner;
+
+public class Soru8 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+        
+        System.out.println("a'yı giriniz: ");
+        double a = input.nextDouble();
+
+        for(int i = 1 ; i <= a; i++){
+        if (a % i == 0) {
+        System.out.println(i);
+        }
+     }
+  }
+}
+```
+### 9) Klavyeden girilen pozitif bir sayının, tamsayı olup olmadığını test eden program.
+```java
+import java.util.Scanner;
+
+public class Soru9 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Pozitif bir sayı giriniz: ");
+        double sayi = input.nextDouble();
+
+        if (sayi <= 0) {
+            System.out.println("Lütfen pozitif  bir sayı giriniz.");
+        } else if (sayi % 1 == 0) {
+            System.out.println("Girilen sayı bir tamsayıdır.");
+        } else {
+            System.out.println("Girilen sayı tamsayı değildir.");
+        }
+
+        
+    }
+}
+
