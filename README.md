@@ -39,7 +39,7 @@ public class Soru2 {
         double a = input.nextDouble();
 
         System.out.println("Kenar 2 Giriniz");
-        double b = input.nextDouble
+        double b = input.nextDouble()
 
         double hipo = Math.sqrt(a*a + b*b);
 
@@ -48,7 +48,7 @@ public class Soru2 {
 }
 ```
 
-### 3) Klavyeden girilen iki sayının toplamını, farkını, çarpımını ve bölümünü hesaplayan program.
+### 3) Klavyeden girilen iki sayının toplamını ve çarpımını  hesaplayan program.
 
 ```java
 import java.util.Scanner;
@@ -57,23 +57,18 @@ public class Soru3 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("1. sayıyı giriniz: ");
-        double s1 = input.nextDouble();
+        System.out.println("Sayi 1 Giriniz");
+        double a = input.nextDouble();
 
-        System.out.print("2. sayıyı giriniz: ");
-        double s2 = input.nextDouble();
+        System.out.println("Sayi 2 Giriniz");
+        double b = input.nextDouble();
 
-        System.out.println("Toplam: " + (s1 + s2));
-        System.out.println("Fark: " + (s1 - s2));
-        System.out.println("Çarpım: " + (s1 * s2));
+        System.out.println("Toplam: " + (a + b));
+        System.out.println("Çarpim: " + (a * b));
 
-        if (s2 != 0) {
-            System.out.println("Bölüm: " + (s1 / s2));
-        } else {
-            System.out.println("Bölüm: Tanımsız (0'a bölünemez)");
-        }
-
-        input.close();
+    
     }
 }
 ```
+### 4) Klavyeden kütlesi ve molekül ağırlığı girilen maddenin mol sayısını hesaplayan program.
+
