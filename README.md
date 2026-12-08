@@ -201,4 +201,24 @@ public class Soru9 {
         
     }
 }
+```
+### 10) Kendi hanelerine tam bölünen 11-99 arasındaki tamsayıları listeleyen program.
+```java
+public class Soru10 {
+    public static void main(String[] args) {
+        System.out.println("11-99 arası kendi basamaklarına tam bölünen sayılar:");
+
+        for (int sayi = 11; sayi <= 99; sayi++) {
+            int onlar = sayi / 10;
+            int birler = sayi % 10;
+
+            if (onlar != 0 && birler != 0) {
+                if (sayi % onlar == 0 && sayi % birler == 0) {
+                    System.out.println(sayi);
+                }
+            }
+        }
+    }
+}
+    
 
