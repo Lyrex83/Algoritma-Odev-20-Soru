@@ -20,12 +20,13 @@ public class Soru1 {
         double alan = 0.5 * a * b * Math.sin(Math.toRadians(aci));
 
         System.out.println("Üçgenin alanı: " + alan);
-        input.close();
+        
     }
 }
 ```
 
-### 2) Klavyeden yarıçapı girilen dairenin alanını ve çevresini hesaplayan program.
+### 2) Klavyeden iki dik kenarı girilen dik üçgenin hipotenüsünü hesaplayan program
+
 
 ```java
 import java.util.Scanner;
@@ -34,15 +35,15 @@ public class Soru2 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
-        System.out.print("Yarıçapı giriniz: ");
-        double r = input.nextDouble();
+        System.out.println("Kenar 1 Giriniz ");
+        double a = input.nextDouble();
 
-        double alan = Math.PI * r * r;
-        double cevre = 2 * Math.PI * r;
+        System.out.println("Kenar 2 Giriniz");
+        double b = input.nextDouble
 
-        System.out.println("Alan: " + alan);
-        System.out.println("Çevre: " + cevre);
-        input.close();
+        double hipo = Math.sqrt(a*a + b*b);
+
+        System.out.println("Hipotenüs" + hipo);
     }
 }
 ```
