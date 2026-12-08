@@ -111,3 +111,28 @@ public class Soru5 {
    }
 }
 ```
+### 6) Klavyeden girilen iki sayıdan büyük olanı bulan program
+```java
+import java.util.Scanner;
+
+public class Soru6 {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("1. sayiyi giriniz: ");
+        double sayi1 = input.nextDouble();
+
+        System.out.print("2. sayiyi giriniz: ");
+        double sayi2 = input.nextDouble();
+
+        if (sayi1 > sayi2) {
+            System.out.println("Büyük Sayi: " + sayi1);
+        } else if (sayi2 > sayi1) {
+            System.out.println("Büyük Sayi: " + sayi2);
+        } else {
+            System.out.println("İki sayi birbirine eşittir");
+        }
+
+    }
+}
+```
